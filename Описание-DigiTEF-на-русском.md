@@ -96,4 +96,13 @@ DigiTEF распространяется путем загрузки на эле
 
 # Связь с разработчиками
 
+Демонстрация большинства возможностей, указанных компонентов представлена на сайте https://unicfd.ru. Подробнее об алгоритмах и методах, реализованных в соответствующих компонентах можно узнать в следующих статьях:
+1. Kraposhin, M. V., Elizarova, T. G., Istomina, M. A., Ryazanov, D. A., & Vatutin, K. A. (2018). Numerical simulation of compressible gas flows using regularized gas dynamic equations solver QGDFoam. Paper presented at the AIP Conference Proceedings, 2027, doi:10.1063/1.5065199 
+2. Kraposhin, M. V., Banholzer, M., Pfitzner, M., & Marchevsky, I. K. (2018). A hybrid pressure-based solver for nonideal single-phase fluid flows at all speeds. International Journal for Numerical Methods in Fluids, 88(2), 79-99. doi:10.1002/fld.4512
+3. Kraposhin, M. V., Smirnova, E. V., Elizarova, T. G., & Istomina, M. A. (2018). Development of a new OpenFOAM solver using regularized gas dynamic equations. Computers and Fluids, 166, 163-175. doi:10.1016/j.compfluid.2018.02.010
+4. Kraposhin, M. V., Ryazanov, D. A., Smirnova, E. V., Elizarova, T. G., & Istomina, M. A. (2018). Development of OpenFOAM solver for compressible viscous flows simulation using quasi-gas dynamic equations. Paper presented at the Proceedings - 2017 Ivannikov ISPRAS Open Conference, ISPRAS 2017, 2018-January 117-123. doi:10.1109/ISPRAS.2017.00026 
+5. Kraposhin, M., Bovtrikova, A., & Strijhak, S. (2015). Adaptation of kurganov-tadmor numerical scheme for applying in combination with the PISO method in numerical simulation of flows in a wide range of mach numbers. Paper presented at the Procedia Computer Science, 66, 43-52. doi:10.1016/j.procs.2015.11.007 
+6. Epikhin, A., Evdokimov, I., Kraposhin, M., Kalugin, M., & Strijhak, S. (2015). Development of a dynamic library for computational aeroacoustics applications using the OpenFOAM open source package. Paper presented at the Procedia Computer Science, 66, 150-157. doi:10.1016/j.procs.2015.11.018
+7. Крапошин М.В. Возможности гибридного метода аппроксимации конвективных потоков при моделировании течений сжимаемых сред // Труды Института системного программирования РАН. 2016. Т. 28. № 3. С. 267-326.
+
 С вопросами, пожеланиями и сообщениями об ошибках просим обращаться по электронной почте unicfd at ispras.ru. 
